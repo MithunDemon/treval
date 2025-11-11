@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Hello, World!</title>
+  
+
+  <style>
+  *
+  {
+    padding:0;
+    margin:0;
+    font-family: Arial, sans-serif;
+    
+  }
+  
+  body
+  {
+    background-color:white;
+    
+  }
+  
+  .int
+  {
+    background-image:url("https://images.pexels.com/photos/2303781/pexels-photo-2303781.jpeg");
+    background-size:cover;
+    background-repeat:no-repeat;
+    height:400px;
+    background-position:fixed;
+    margin-right:0;  
+  }
+  
+  .int h1 
+  {
+    padding-top:30px;
+    padding-left:20px;
+    font-family: Arial, sans-serif;
+    opacity: 0;
+    animation: fadeIn 3s ease-in forwards;
+    
+  }
+ 
+@keyframes fadeIn
+  {
+    from 
+    { 
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to
+    { 
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .int p
+  {
+    padding-top:30px;
+    padding-left:30px;
+    font-weight:bold;
+    background-position:fixed;
+  }
+  
+  .head
+  {
+    display:flex;
+    gap:20px;
+    padding-top:20px;
+    padding-left:100px;
+   
+    font-weight:bold;
+  
+  }
+  
+  .head li
+  {
+    display:flex;
+    gap:20px;
+    text-decoration:none;
+  }
+  
+  .head  a
+  {
+    text-decoration:none;
+    color:purple;
+  }
+  
+  .head a:hover
+  {
+    color:#ff6600;
+  }
+  
+  
+  
+  .head  nav a
+  {
+    background-color:#2ecc71;
+    text-decoration:none;
+    color:black;
+    font-size:18px;
+    width:40px;
+    padding:5px;
+    border-radius:5px;
+  }
+  
+   .nn
+  {
+    
+    text-decoration:none;
+    padding-left:150px;
+    background-color:#ff6600;
+    text-decoration:none;
+    color:white;
+    font-size:18px;
+    width:40px;
+    padding:10px 35px 10px 35px;
+    border-radius:6px;
+    text-align:center;
+    margin-top:0px;
+    margin-left:105px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5); 
+    font-weight:bold;
+  }
+  
+  .information 
+  {
+    text-align:center;
+    padding-top:0px;
+    /*border:3px solid grey;*/
+    border-radius:20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5); 
+    background-color:lightgrey;
+    margin-left:20px;
+    margin-right:20px;
+    gap:10px; 
+  }
+   .img1 img 
+  {
+    width:319px;
+    margin-top:0px;
+    /*border:3px solid gray;*/
+    border-radius:10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5); 
+    transition: transform 0.5s;
+  }
+  
+  .img1 img:hover 
+  {
+     transform: translatey(20px);
+  }
+  
+  .img1 p
+  {
+    margin-top:10px;
+    color:black;
+    text-align:center;
+    font-family: Arial, sans-serif;
+  }
+  .img2 img
+  {
+    width:319px;
+    height:170px;
+    /*border:3px solid grey;*/
+    border-radius:10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5); 
+    transition: transform 0.5s;
+  }
+  
+  .img2 img:hover 
+  {
+  transform: translatey(20px);
+  }
+  
+  .img2 p
+  {
+    margin-top:20px;
+    color:black;
+    text-align:center;   
+   font-family: Arial, sans-serif;   
+  }
+ 
+  #nin
+  {
+    color:white;
+    font-size:40px;
+    padding-top:60px;
+    text-align:center;
+  }
+  
+  .grid
+  {
+    /*background: linear-gradient(to right, #f3e7e9, #e3eeff);*/
+    /*background-color: #f5f0e6;*/
+    /*background: linear-gradient(to bottom, #f0f0f0, #dcdcdc);*/
+    background-color: #e8d8c3;
+    background-attachment:fixed;
+    display:grid;
+    
+  }
+  
+  .kannada
+  {
+    margin-top:30px;
+    text-align:center;
+    font-size:25px;
+    
+  }
+  
+  /*background-color: lightblue;
+background-color: skyblue;
+background-color: #007BFF;   Bootstrap blue 
+background-color: #1E90FF;   Dodger Blue */
+  
+  .div1 
+  {
+    padding-top:10px;
+   
+        
+  }
+ 
+    .div1 a
+  {
+            text-decoration:none;
+  }
+  
+  .div2
+  {
+            padding-bottom:10px;
+  }
+  
+  .div2 a
+  {
+            text-decoration:none;
+  }
+  
+  /*rgba(0, 0, 255, 0.3)*/
+  .main
+  {
+    background-color: rgba(0, 0, 255, 0.3);
+    backdrop-filter: blur(10px);
+    margin-top:30px;
+    border-radius:0px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5); 
+  }
+  
+  .div4 
+  {
+    background-color:grey;
+    text-align:center;
+    margin:10px;
+    border-radius:7px;
+    font-size:18px;
+    height:300px;
+    padding-top:20px;
+    margin-top:20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);  
+  }
+
+  .div4  a
+  {
+    
+    background-color:#FF7043;
+    padding:10px;
+    border-radius:3px;
+    padding-left:50px;
+    padding-right:50px;
+    color:white;
+    font-size:12px;
+    font-weight:bold;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);     
+  }
+  
+  .div4 img
+  {
+    border-radius:4px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5); 
+    border:2px outset white;
+    width:230px;
+    
+    
+  }
+  
+  .desc 
+  {
+    font-size: 15px;
+    color: #f0f0f0;
+    margin: 8px 0 15px 0;
+    text-align: center;
+    line-height: 1.4;
+  }
+  
+  .photo.pho1
+  {
+   
+    display:flex;
+     height:260px;
+    background-color: #007BFF; 
+    
+  }
+  
+  .pho1
+  {
+    
+    display:flex;
+    
+  }
+  
+  .pho1,img
+  {
+   
+    background-color:grey;
+    border:1px outset grey;
+    border-radius:10px;
+    box-shadow: 2px 4px 4px 6px; 
+   
+  
+        
+   
+  }
+  
+  .iam1
+  {
+    margin-top:20px;
+    text-align:center;
+    text-decoration:underline;
+    
+  }
+  
+  #para
+  {
+    
+    
+    text-align:center;
+   font-weight:bold;
+    text-decoration:cursive;
+    border-radius:7px;
+    font-size:14px;
+     margin-left:10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5); 
+  
+
+    
+    
+    
+  }
+  
+
+  
+  </style>
+  <script>
+            function gree() 
+            {
+                alert("This page only for moblie response");
+            }
+        </script>
+ 
+</head>
+<body onload="gree()">
+ 
+  <section class="int">
+    
+    <section class="head">
+           
+      <li><a href="">Home</a></li>
+       <li><a href="aboutt.html">about</a></li>
+       <li><a href="">contact</a></li>
+      <nav><a href="date.html">Log in</a>
+      </nav>
+      
+         
+    </section>
+    <h1>Welcome to <span style="color:orange;font-weight:bold;font-size:45px;">Mithun <br> Travels</span></h1>
+    <p> “Travel to explore, discover, and create memories that last forever.” 
+</p>
+
+    
+    <br><br>
+    <br><br><br><a href="" class="nn">Book Now</a>
+    
+  </section>
+  <hr>
+  <hr>
+  
+  <section class="grid">
+    <h2 id="nin"></h2>
+    
+  <section  class="information">
+    
+    <section class="img1"> 
+      <img src="https://images.pexels.com/photos/4134644/pexels-photo-4134644.jpeg" width="300" height="160" >   
+      <p> Durbar Hall – A grand hall used for royal meetings, with beautiful pillars and chandeliers.
+  Kalyana Mantapa (Marriage Hall) – Features a glass dome and artistic tiles.
+Golden Throne – A symbol of royal power, displayed during Dasara
+ Ambavilasa (Diwan-e-Khas) – A private audience hall known for its ornate ceilings and ivory doors.
+ </p><br>
+   </section>
+    
+    
+    
+  </section><br><br>
+    
+    
+  
+  
+  <section  class="information">
+    <section class="img2">
+      <img src="https://images.pexels.com/photos/28616617/pexels-photo-28616617.jpeg" width="300" height="150">
+      <p>The monument is built using dark grey basalt stone.
+The dome has a diameter of 44 meters and stands without any pillars supporting it — a great engineering wonder of its time.
+It is the second-largest dome in the world, after St. Peter’s Basilica in Rome.
+The building rests on a cube, with four tall minarets at the corners, each having winding staircases.</p><br>
+    </section> 
+     </section> 
+    <br><br>
+    
+    
+    
+  
+    <section  class="information">
+    <section class="img2">
+      <img src="https://images.pexels.com/photos/11758101/pexels-photo-11758101.jpeg" width="300" height="150">
+      <p>Chikmagalur is a beautiful hill station located in the state of Karnataka, India. The name Chikmagalur means “The Land of the Younger Daughter” in Kannada. It is famous for its lush green coffee plantations, misty mountains, waterfalls, and pleasant weather. Chikmagalur is also known as the birthplace of Indian coffee, as the Sufi saint Baba Budan first brought coffee seeds from Yemen and planted them in this region.</p><br>
+    </section>
+    </section> <br><br>
+    
+    
+    
+    
+  <section  class="information">
+    <section class="img2">
+      <img src="https://images.pexels.com/photos/12299356/pexels-photo-12299356.jpeg" width="300" height="150">
+      <p>Yana is a beautiful and unique tourist spot located in the Uttara Kannada district of Karnataka, about 25 km from Gokarna. It is famous for its black limestone rock formations surrounded by dense forests and hills. The two main rock formations are known as Bhairaveshwara Shikhara and Mohini Shikhara. These tall, natural rocks look striking and attract many nature lovers, trekkers, and photographers. </p><br>
+    </section>
+    </section> 
+    
+    
+    <section class="kannada">
+      <h2> <u>Top Tourist Places in Karnataka </u></h2>
+      
+    </section>
+    <section class="kannada2">
+      
+      <div class="main">
+        
+      <div class="div1">
+        
+      <div class="div4">
+        <h3>Famous Heritage and Cultural Cities</h3><br>
+        <img src="https://images.pexels.com/photos/19272041/pexels-photo-19272041.jpeg" height="110" width="200"><br><br>
+        <a href="place1.html">GO NOW</a><br><br>
+        <p class="desc">Discover ancient architecture, vibrant culture, and timeless traditions.</p>
+      </div>
+        
+        
+      
+      <div class="div4">
+        <h3>Hill Stations and Nature Spots</h3><br>
+         <img src="https://images.pexels.com/photos/11585760/pexels-photo-11585760.jpeg" height="110" width="200"><br><br>
+         <a href="place2">GO NOW</a><br><br>
+         <p class="desc">Breathe in cool mountain air and enjoy breathtaking scenic views.</p>
+      </div>
+        </div>
+        
+        
+      
+      <div class="div2">
+      <div class="div4">
+        <h3>Beaches and Coastal Towns</h3><br>
+        <img src="https://images.pexels.com/photos/34527371/pexels-photo-34527371.jpeg" height="110" width="200"><br><br>
+        <a href="place3">GO NOW</a><br><br>
+        <p class="desc">Relax on sunny shores, explore coastal beauty, and enjoy seaside adventures.</p>
+      </div>
+        
+        
+        
+      
+      <div class="div4">
+        <h3>Wildlife and Adventure Spots</h3><br>
+        <img src="https://images.pexels.com/photos/4733707/pexels-photo-4733707.jpeg" height="110" width="200"><br><br>
+        <a href="place4">GO NOW</a><br><br>
+        <p class="desc">Experience thrilling safaris, jungle treks, and explore untamed nature.</p>
+      </div>  
+        
+        
+      </div>
+        
+        
+      </div>
+      
+      <section class="iam">
+      
+        <div class="iam1">
+         <h1>“Explore Davangere: Short Trips, Big Experiences!”
+         </h1>
+        </div >
+        
+        <div class="nin">
+        
+        <div class="photo">
+          
+          
+          <div class="pho1">
+          <img src="/storage/emulated/0/DCIM/Screenshots/IMG_20251104_214758.jpg" width="115" height="150">
+            <p id="para">Why go: Located about ~12-17 km from Davangere city. It’s a scenic lake surrounded by small hills, with picnic / nature outing vibes. 
+What to do: Boating at the lake, walking around,
+Tip: Come early morning or late afternoon for best light & cooler temperature.
+          </p>
+          
+          </div>
+          <div class="pho1">
+           <img src="/storage/emulated/0/DCIM/Screenshots/IMG_20251104_214720.jpg" width="115" height="150">
+          </div>
+          <div class="pho1">
+             <img src="/storage/emulated/0/DCIM/Screenshots/IMG_20251104_214818.jpg" width="115" height="150">
+          </div><br><br>
+          
+                   
+
+        </div>
+
+          
+
+                  
+         <div class="photo1">
+           
+                  
+         </div>
+        
+         <div class="photo2">
+                    
+        </div>
+        
+        <div class="photo3">
+                  
+       </div>
+       <div class="photo4">
+                  
+       </div>
+        </div>
+      </section>
+      
+    </section>
+  
+
+    
+  </section>
+  
+  
+ 
+</body>
+</html>
